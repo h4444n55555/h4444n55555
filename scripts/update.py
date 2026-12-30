@@ -24,7 +24,7 @@ def live():
         for k, v in call(f'repos/{USER}/{r["name"]}/languages').items():
             if k not in SKIP_LANG: sizes[k] = sizes.get(k, 0) + v
         if r["size"]:
-            for c in call(f'repos/{USER}/{r["name"]}/commits?author={USER}&per_page=5'):
+            for c in call(f'repos/{USER}/{r["name"]}/commits?author={USER}&per_page=30'):
                 msg = c["commit"]["message"].splitlines()[0]
                 if len(msg) > 4 and not msg.startswith("Merge "):
                     rows.append((c["commit"]["author"]["date"], c["sha"][:7], r["name"], msg)); break
