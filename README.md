@@ -1,64 +1,39 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hans%20Nongmaithem&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Research%20Enthusiast&descAlignY=58&descSize=18" alt="header" width="100%" /> </div> <div align="center"> <img src="https://readme-typing-svg.demolab.com/?font=IBM+Plex+Mono&size=22&duration=2800&pause=1200&color=2DBE91&center=true&vCenter=true&width=600&lines=B.Tech+in+AI+%26+Data+Engineering;IIT+Ropar" alt="Typing SVG" /> </div> <div align="center"> <a href="https://linkedin.com/in/hans-nongmaithem-88504a320" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp; <a href="mailto:2024aib1011@iitrpr.ac.in"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp; <a href="https://kaggle.com/YOUR-KAGGLE-USERNAME" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>&nbsp;&nbsp; </div> <div align="center"> <img src="https://komarev.com/ghpvc/?username=h4444n55555&label=Profile%20Views&color=2DBE91&style=flat" alt="profile views" /> </div>
-
----
-
-Hi 👋 — I'm Hans, a B.Tech student in AI & Data Engineering at IIT Ropar. I'm an AI research enthusiast, actively exploring the breadth of the field to find where I can contribute most, and I love the process of research itself.
-
-
-
----
-
-### Featured projects
-
-| Project | Focus |
-|---|---|
-| [petct-robust-seg](https://github.com/h4444n55555/petct-robust-seg) | Robust PET/CT segmentation |
-| [petct-viewer](https://github.com/h4444n55555/petct-viewer) | PET/CT viewer |
-| [Reducing-Hallucinations-in-Whispr](https://github.com/h4444n55555/Reducing-Hallucinations-in-Whispr) | Reducing hallucinations in Whispr |
-| [Multimodal-Analysis-Dashboards](https://github.com/h4444n55555/Multimodal-Analysis-Dashboards) | Dashboards for multimodal data analysis |
-| [AI211-Habitat-Lab-Project](https://github.com/h4444n55555/AI211-Habitat-Lab-Project) | Habitat Lab coursework project |
-| [kshetri-industries](https://github.com/h4444n55555/kshetri-industries) | Kshetri Industries company work |
-| [Kshetri_Control_Website](https://github.com/h4444n55555/Kshetri_Control_Website) | Kshetri Control website |
-
-### Portfolio
-
-🌐 [View my portfolio](https://portfolio-lemon-five-45.vercel.app/)
-
-### Collaborations
-
-Projects I've worked on with others, hosted in their repositories:
-
-| Project | Owner |
-|---|---|
-| [health-screening](https://github.com/hima1323/health-screening) | [hima1323](https://github.com/hima1323) |
-| [RISC-V-Assembler-64bit-](https://github.com/thyravikant/RISC-V-Assembler-64bit-) | [thyravikant](https://github.com/thyravikant) |
-
----
-
-### Tools I work with
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,c,postgres,pytorch,react,nextjs,typescript,tailwind,fastapi,mongodb,docker,git,vscode,claude" alt="tools" />
+
+<a href="https://hansnongmaithem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="808" alt="Hans Nongmaithem. I build, experiment, and research around AI and machine learning."></picture></a>
+
+[**Portfolio**](https://hansnongmaithem.com) &nbsp;·&nbsp; [**LinkedIn**](https://linkedin.com/in/hans-nongmaithem-88504a320) &nbsp;·&nbsp; [**Email**](mailto:2024aib1011@iitrpr.ac.in)
+
 </div>
 
----
+I'm a B.Tech student in AI & Data Engineering at IIT Ropar.
+
+### Projects
+
+Tap a card to open it.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+<a href="https://github.com/h4444n55555/petct-robust-seg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/petct-dark.svg"><img src="assets/petct-light.svg" width="400" alt="PET/CT Segmentation Robustness: Dice scores of six models dropping as scans degrade"></picture></a>
+<a href="https://github.com/h4444n55555/Reducing-Hallucinations-in-Whispr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whisper-dark.svg"><img src="assets/whisper-light.svg" width="400" alt="Whisper Hallucinations: 28.41% for plain Whisper, 1.27% with projection, 0.87% with a lower threshold"></picture></a>
+<a href="https://github.com/h4444n55555/AI211-Habitat-Lab-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vln-dark.svg"><img src="assets/vln-light.svg" width="400" alt="Vision-Language Navigation: an agent following directions through a floor plan"></picture></a>
+<a href="https://github.com/hima1323/health-screening"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aura-dark.svg"><img src="assets/aura-light.svg" width="400" alt="Aura Screen: pulse and skin temperature read by camera"></picture></a>
+<a href="https://multimodal-analysis-dashboards.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mmac-dark.svg"><img src="assets/mmac-light.svg" width="400" alt="MMAC Study Hub: live thermal, ECG, EMG and rPPG traces"></picture></a>
+<a href="https://github.com/thyravikant/RISC-V-Assembler-64bit-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/riscv-dark.svg"><img src="assets/riscv-light.svg" width="400" alt="64-bit RISC-V Assembler: instructions turning into machine code"></picture></a>
+
 </div>
 
----
+### Links and credits
 
-### Stats
+| Project | More | Built with |
+|---|---|---|
+| PET/CT Robustness | [Live model viewer](https://github.com/h4444n55555/petct-viewer) | Ravikant Sharma, Rishav Kumar |
+| Whisper Hallucinations | [Report](https://github.com/h4444n55555/Reducing-Hallucinations-in-Whispr/blob/main/report/Whisper_HalluSpace_Report.pdf) · [Original paper](https://arxiv.org/abs/2609.04561) | Ravikant Sharma |
+| Vision-Language Navigation | [Code](https://github.com/h4444n55555/AI211-Habitat-Lab-Project) | Ravikant Sharma, Rishav Kumar |
+| Aura Screen | [Code](https://github.com/hima1323/health-screening) | Himanshu Patel |
+| MMAC Study Hub | [Code](https://github.com/h4444n55555/Multimodal-Analysis-Dashboards) · [Video](https://www.youtube.com/watch?v=e6dh0Q-tbj0) | Himanshu Patel |
+| RISC-V Assembler | [Code](https://github.com/thyravikant/RISC-V-Assembler-64bit-) | Ravikant Sharma |
 
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=h4444n55555&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
+### Tools
 
-
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="footer" width="100%" />
-</div>
+Python, C, SQL, PyTorch, OpenCV, FastAPI, React, Next.js, TypeScript, Tailwind, MongoDB, Docker, Git
